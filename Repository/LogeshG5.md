@@ -40,6 +40,11 @@ uri: github:LogeshG5/silverbullet-libraries/Formatter.md
 website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Formatter.md
 description: Format markdown documents with prettier
 ---
+name: 🎨 Eva
+uri: github:LogeshG5/silverbullet-libraries/Themes/Eva.md
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Themes/Eva.md
+description: Eva Theme
+---
 name: 🗂️ Journal Navigation Widget
 uri: github:LogeshG5/silverbullet-libraries/JournalNavigationWidget.md
 website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/JournalNavigationWidget.md

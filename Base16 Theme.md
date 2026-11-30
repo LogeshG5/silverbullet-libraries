@@ -1,5 +1,5 @@
 ---
-Name: "Library/LogeshG5/Base16 Theme"
+name: "Library/LogeshG5/Base16 Theme"
 tags: meta/library
 pageDecoration.prefix: "🎨 "
 ---

@@ -80,6 +80,11 @@ uri: github:LogeshG5/silverbullet-libraries/Create Page.md
 website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Create Page.md
 description: Create Page in Same Directory
 ---
+name: Bulk Task Updater
+uri: github:LogeshG5/silverbullet-libraries/Bulk Task Updater.md
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Bulk Task Updater.md
+description: Utilities to update tasks in a page
+---
 name: 🖨️ Export As PDF with Pandoc
 uri: github:LogeshG5/silverbullet-libraries/Export As PDF with Pandoc.md
 website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Export As PDF with Pandoc.md

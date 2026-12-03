@@ -1,11 +1,13 @@
+# SilverBullet libraries
+
 This is a collection of plugins (libraries) for [SilverBullet](https://silverbullet.md) by `Logesh G`.
 
-## Install
+## Installation
 
-Add this repository in SilverBullet with the `Library: Add Repository` command and the URI:
+Open **Workbench → Libraries** and add this repository:
 
 ```text
 https://github.com/LogeshG5/silverbullet-libraries/blob/main/Repository/LogeshG5.md
 ```
 
-Then install a plugin with `Library: Install`.
+Then install libraries from the available list.

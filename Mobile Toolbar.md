@@ -343,7 +343,7 @@ local menus = {
         { icon = "bold", cmd = "Text: Bold" },
         { icon = "italic", cmd = "Text: Italic" },
         { icon = "quote", cmd = "Text: Quote" },
-        { icon = "check", cmd = "Text: Toggle Task Item" },
+        { icon = "list-todo", cmd = "Text: Toggle Task Item" },
         { icon = "list", cmd = "Text: Toggle Bullet List" },
         { icon = "highlighter", cmd = "Text: Marker" },
         { icon = "trash-2", cmd = "Delete Line" },

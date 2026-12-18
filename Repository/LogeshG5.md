@@ -22,8 +22,7 @@ uri: https://github.com/LogeshG5/silverbullet-drawio/blob/main/PLUG.md
 name: PlantUML diagrams
 author: Logesh
 description: Support for [PlantUML](https://plantuml.com/) in SilverBullet.
-website: https://github.com/LogeshG5/silverbullet-plantuml
-uri: https://github.com/LogeshG5/silverbullet-plantuml/blob/main/PLUG.md
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/PlantUML.md
 ---
 name: 🧰 Mobile Toolbar
 uri: github:LogeshG5/silverbullet-libraries/Mobile Toolbar.md

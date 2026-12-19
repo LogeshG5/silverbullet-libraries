@@ -1,3 +1,8 @@
+---
+name: "Library/LogeshG5/PlantUML"
+tags: meta/library
+---
+
 # PlantUML
 
 Render PlantUML diagrams directly inside SilverBullet using the TeaVM-compiled PlantUML browser engine. No Java installation or remote rendering server is required.

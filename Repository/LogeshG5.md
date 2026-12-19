@@ -23,85 +23,102 @@ name: PlantUML diagrams
 author: Logesh
 description: Support for [PlantUML](https://plantuml.com/) in SilverBullet.
 website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/PlantUML.md
+uri: github:LogeshG5/silverbullet-libraries/PlantUML.md
 ---
 name: 🧰 Mobile Toolbar
-uri: github:LogeshG5/silverbullet-libraries/Mobile Toolbar.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Mobile Toolbar.md
+author: Logesh
 description: Mobile Toolbar
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Mobile Toolbar.md
+uri: github:LogeshG5/silverbullet-libraries/Mobile Toolbar.md
 ---
 name: 📅 Annual Calendar
-uri: github:LogeshG5/silverbullet-libraries/Annual Calendar.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Annual Calendar.md
+author: Logesh
 description: Annual Calendar
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Annual Calendar.md
+uri: github:LogeshG5/silverbullet-libraries/Annual Calendar.md
 ---
 name: 🧹 Formatter
-uri: github:LogeshG5/silverbullet-libraries/Formatter.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Formatter.md
+author: Logesh
 description: Format markdown documents with prettier
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Formatter.md
+uri: github:LogeshG5/silverbullet-libraries/Formatter.md
 ---
 name: 🎨 Eva
-uri: github:LogeshG5/silverbullet-libraries/Themes/Eva.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Themes/Eva.md
+author: Logesh
 description: Eva Theme
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Themes/Eva.md
+uri: github:LogeshG5/silverbullet-libraries/Themes/Eva.md
 ---
 name: 🗂️ Journal Navigation Widget
-uri: github:LogeshG5/silverbullet-libraries/JournalNavigationWidget.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/JournalNavigationWidget.md
+author: Logesh
 description: Navigate Weekly/Daily Journals
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/JournalNavigationWidget.md
+uri: github:LogeshG5/silverbullet-libraries/JournalNavigationWidget.md
 ---
-name: 🔍︎ RG Search
-uri: github:LogeshG5/silverbullet-libraries/RG Search.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/RG Search.md
+name: 🔍︎RG Search
+author: Logesh
 description: Search with RG
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/RG Search.md
+uri: github:LogeshG5/silverbullet-libraries/RG Search.md
 ---
 name: 🎨 Base16 Theme
-uri: github:LogeshG5/silverbullet-libraries/Base16 Theme.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Base16 Theme.md
+author: Logesh
 description: Configurable Theme with Base16 Colors
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Base16 Theme.md
+uri: github:LogeshG5/silverbullet-libraries/Base16 Theme.md
 ---
 name: ➕ Auto Fold Frontmatter
-uri: github:LogeshG5/silverbullet-libraries/Auto Fold Frontmatter.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Auto Fold Frontmatter.md
+author: Logesh
 description: Fold Frontmatter Automatically
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Auto Fold Frontmatter.md
+uri: github:LogeshG5/silverbullet-libraries/Auto Fold Frontmatter.md
 ---
 name: 📑 Headings Picker
-uri: github:LogeshG5/silverbullet-libraries/Headings Picker.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Headings Picker.md
+author: Logesh
 description: Picker for headings
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Headings Picker.md
+uri: github:LogeshG5/silverbullet-libraries/Headings Picker.md
 ---
 name: 🏠 Journal As Index
-uri: github:LogeshG5/silverbullet-libraries/Journal As Index.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Journal As Index.md
+author: Logesh
 description: On clicking home navigate to Journal
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Journal As Index.md
+uri: github:LogeshG5/silverbullet-libraries/Journal As Index.md
 ---
 name: 📄 Create Page in Same Directory
-uri: github:LogeshG5/silverbullet-libraries/Create Page.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Create Page.md
+author: Logesh
 description: Create Page in Same Directory
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Create Page.md
+uri: github:LogeshG5/silverbullet-libraries/Create Page.md
 ---
 name: Bulk Task Updater
-uri: github:LogeshG5/silverbullet-libraries/Bulk Task Updater.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Bulk Task Updater.md
+author: Logesh
 description: Utilities to update tasks in a page
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Bulk Task Updater.md
+uri: github:LogeshG5/silverbullet-libraries/Bulk Task Updater.md
 ---
 name: 🖨️ Export As PDF with Pandoc
-uri: github:LogeshG5/silverbullet-libraries/Export As PDF with Pandoc.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Export As PDF with Pandoc.md
+author: Logesh
 description: Export As PDF with Pandoc
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Export As PDF with Pandoc.md
+uri: github:LogeshG5/silverbullet-libraries/Export As PDF with Pandoc.md
 ---
 name: 🖨️ Print Preview with Pandoc
-uri: github:LogeshG5/silverbullet-libraries/Print Preview.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Print Preview.md
+author: Logesh
 description: Print Preview with Pandoc
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Print Preview.md
+uri: github:LogeshG5/silverbullet-libraries/Print Preview.md
 ---
 name: 👁️‍🗨️ Toggle Title Bar Visibility
-uri: github:LogeshG5/silverbullet-libraries/Toggle Title Bar Visibility.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Toggle Title Bar Visibility.md
+author: Logesh
 description: Toggle Title Bar Visibility
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Toggle Title Bar Visibility.md
+uri: github:LogeshG5/silverbullet-libraries/Toggle Title Bar Visibility.md
 ---
 name: 📝 Git
-uri: github:LogeshG5/silverbullet-libraries/Git.md
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Git.md
+author: Logesh
 description: Git plugin
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Git.md
+uri: github:LogeshG5/silverbullet-libraries/Git.md
 ---
 ```

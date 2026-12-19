@@ -55,6 +55,47 @@ description: Navigate Weekly/Daily Journals
 website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/JournalNavigationWidget.md
 uri: github:LogeshG5/silverbullet-libraries/JournalNavigationWidget.md
 ---
+name: 📄 Create Page in Same Directory
+author: Logesh
+description: Create Page in Same Directory
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Create Page.md
+uri: github:LogeshG5/silverbullet-libraries/Create Page.md
+---
+name: Bulk Task Updater
+author: Logesh
+description: Utilities to update tasks in a page
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Bulk Task Updater.md
+uri: github:LogeshG5/silverbullet-libraries/Bulk Task Updater.md
+---
+name: 🏠 Journal As Index
+author: Logesh
+description: On clicking home navigate to Journal
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Journal As Index.md
+uri: github:LogeshG5/silverbullet-libraries/Journal As Index.md
+---
+name: 🖨️ Export As PDF with Pandoc
+author: Logesh
+description: Export As PDF with Pandoc
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Export As PDF with Pandoc.md
+uri: github:LogeshG5/silverbullet-libraries/Export As PDF with Pandoc.md
+---
+name: 🖨️ Print Preview with Pandoc
+author: Logesh
+description: Print Preview with Pandoc
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Print Preview.md
+uri: github:LogeshG5/silverbullet-libraries/Print Preview.md
+---
+name: 👁️‍🗨️ Toggle Title Bar Visibility
+author: Logesh
+description: Toggle Title Bar Visibility
+website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Toggle Title Bar Visibility.md
+uri: github:LogeshG5/silverbullet-libraries/Toggle Title Bar Visibility.md
+---
+```
+
+## Archived
+
+```
 name: 🔍︎RG Search
 author: Logesh
 description: Search with RG
@@ -78,42 +119,6 @@ author: Logesh
 description: Picker for headings
 website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Headings Picker.md
 uri: github:LogeshG5/silverbullet-libraries/Headings Picker.md
----
-name: 🏠 Journal As Index
-author: Logesh
-description: On clicking home navigate to Journal
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Journal As Index.md
-uri: github:LogeshG5/silverbullet-libraries/Journal As Index.md
----
-name: 📄 Create Page in Same Directory
-author: Logesh
-description: Create Page in Same Directory
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Create Page.md
-uri: github:LogeshG5/silverbullet-libraries/Create Page.md
----
-name: Bulk Task Updater
-author: Logesh
-description: Utilities to update tasks in a page
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Bulk Task Updater.md
-uri: github:LogeshG5/silverbullet-libraries/Bulk Task Updater.md
----
-name: 🖨️ Export As PDF with Pandoc
-author: Logesh
-description: Export As PDF with Pandoc
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Export As PDF with Pandoc.md
-uri: github:LogeshG5/silverbullet-libraries/Export As PDF with Pandoc.md
----
-name: 🖨️ Print Preview with Pandoc
-author: Logesh
-description: Print Preview with Pandoc
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Print Preview.md
-uri: github:LogeshG5/silverbullet-libraries/Print Preview.md
----
-name: 👁️‍🗨️ Toggle Title Bar Visibility
-author: Logesh
-description: Toggle Title Bar Visibility
-website: https://github.com/LogeshG5/silverbullet-libraries/blob/main/Toggle Title Bar Visibility.md
-uri: github:LogeshG5/silverbullet-libraries/Toggle Title Bar Visibility.md
 ---
 name: 📝 Git
 author: Logesh

@@ -10,7 +10,7 @@ files:
 
 This plugin allows you to build and visualize a full-year calendar dynamically by writing a simple list of events and groups directly in your space.
 
-## How to Use
+## 1. How to Define Events & Groups
 
 To display items on your Annual Calendar, you just need to create a list in your workspace. You tag events using #CalEvent and style them into categories using #CalGroup.
 
@@ -54,6 +54,40 @@ Groups allow you to color-code your calendar so you can distinguish between work
 Holiday is a special group as Holiday events will highlight the day with a light green background like weekends.
 
 💡 Pro-Tip on Colors: The system accepts standard rgba color values. Keeping the alpha channel (the last number, e.g., 0.50) semi-transparent ensures that your calendar text remains easy to read when highlighted!
+
+## 2. View the Calendar
+
+1. Run `Show Annual Calendar` to the calendar in full screen. 
+
+(or)
+
+2. Add Silverbullet Calendar Widget
+
+Add the below snippet to your page to see Silverbullet's calendar widget,
+
+```
+${widgets.calendar(
+  query [[
+    from c = index.items("CalEvent")
+    select {
+      ref = c.ref,
+      name = c.name,
+      text = c.text,
+      group = c.group,
+      startDate = AnnualCalendar.convertDate(c.startDate),
+      endDate = AnnualCalendar.convertDate(c.endDate)
+    }
+  ]],
+  {
+    start = "startDate",
+    endDate = "endDate",
+    colorBy = AnnualCalendar.colorBy
+  }
+)}
+```
+```
+```
+
 
 ## Implementation
 
@@ -797,3 +831,44 @@ const MAX_LANES_COLLAPSED = 2;
 }
 ```
 
+
+### For Calendar Widget
+
+```space-lua
+-- priority: -1
+-- boot: true
+AnnualCalendar = AnnualCalendar or {}
+
+AnnualCalendar.colors = {}
+for _, c in ipairs(query [[
+  from c = index.items("CalGroup")
+  select {group = c.name, color = c.color}
+]]) do
+  AnnualCalendar.colors[c.group] = c.color
+end
+
+function AnnualCalendar.colorBy(event)
+  return AnnualCalendar.colors[event.group] or "rgba(122, 162, 247, 0.50)"
+end
+
+-- Converts date from Annual Calendar to SB Calendar format
+AnnualCalendar.convertDate = function (dateStr)
+  local year = os.date("%Y")
+  local day, month, fullYear
+  if dateStr == nil then return end
+  day, month, fullYear = dateStr:match("^(%d%d)-(%d%d)-(%d%d%d%d)$")
+
+  if day and month and fullYear then
+    return fullYear .. "-" .. month .. "-" .. day
+  end
+
+  day, month = dateStr:match("^(%d%d)-(%d%d)$")
+
+  if day and month then
+    return year .. "-" .. month .. "-" .. day
+  end
+
+  return ''
+end
+
+```

@@ -59,7 +59,7 @@ function Journal.taskDashboard()
     tasks = tasks .. "\n### Important\n"
     tasks = tasks .. template.each(important_tasks, templates.taskItem)
   end
- 
+
   if #urgent_tasks > 0 then
     tasks = tasks .. "### Urgent\n"
     tasks = tasks .. template.each(urgent_tasks, templates.taskItem)
@@ -72,19 +72,21 @@ function Journal.taskDashboard()
   end
 end
 
-event.listen {
-  name = "hooks:renderTopWidgets", -- or hooks:renderBottomWidgets
-  run = function(e)
-    if not editor.getCurrentPage().startsWith(journalPath) then
+view.define {
+  name = "example.notice",
+  dock = "page-top",
+  frame = "minimal",
+  content = function()
+    if not editor.getCurrentPage():startsWith(journalPath)  then
         return
     end
-    return widget.html ( 
+    return widget.html (
       dom.div {
         class = "top-widget",
         Journal.navigateWidget(editor.getCurrentPage()),
         Journal.taskDashboard(),
       }
     )
-  end
+  end,
 }
 ```
